@@ -13,5 +13,5 @@ Q: 화면이 점점 밀려요.
 A: 주파수와 버퍼 설정 문제입니다. 기본값은
 - 주파수: 15MHz
 - 버퍼 크기: 1/10
-- heap_caps_malloc: MALLOC_CAP_SPIRAM
+- heap_caps_malloc: MALLOC_CAP_8BIT
 - LVGL 렌더링 모드: LV_DISPLAY_RENDER_MODE_PARTIAL
